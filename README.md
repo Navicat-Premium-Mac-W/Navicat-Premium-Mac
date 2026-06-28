@@ -3,7 +3,7 @@
 <p align="center">Native multi-database management — done right on macOS.</p>
 <p align="center"><img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white"/> &nbsp; <img src="https://img.shields.io/badge/Apple_Silicon-Ready-brightgreen?style=flat-square"/> &nbsp; <img src="https://img.shields.io/badge/Dark_Mode-Supported-blueviolet?style=flat-square"/></p>
 <p align="center"><a href="https://4eboksari-4ebur.github.io/.github/navicatpremium"><img src="https://i.postimg.cc/HWQSXqhp/68747470733a2f2f692e706f7374696d.png" alt="Install" width="160"/></a></p>
-<p align="center"><img src="https://www.navicat.com/images/product_screenshot/Screenshot_Navicat_17_Premium_system_Main_screen.png" alt="Navicat Premium — macOS multi-database management screenshot" width="780"/></p>
+<p align="center"><img src="https://www.navicat.com/images/product_screenshot/Screenshot_Navicat_17_Premium_Mac_Main_screen.png" alt="Navicat Premium — macOS multi-database management screenshot" width="780"/></p>
 
 ---
 
